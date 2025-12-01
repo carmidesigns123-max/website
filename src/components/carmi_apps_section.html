@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Apps - Carmi Designs</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+            color: white;
+        }
+
+        .section-header h1 {
+            font-size: 3em;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .section-header p {
+            font-size: 1.3em;
+            opacity: 0.9;
+        }
+
+        .apps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .app-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .app-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+        }
+
+        .app-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            gap: 20px;
+        }
+
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            flex-shrink: 0;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .app-icon.reminder {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .app-icon.billing {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .app-title-group h2 {
+            font-size: 1.8em;
+            color: #2d3748;
+            margin-bottom: 5px;
+        }
+
+        .app-tagline {
+            color: #718096;
+            font-size: 0.95em;
+            font-weight: 500;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-top: 8px;
+        }
+
+        .status-badge.available {
+            background: #48bb78;
+            color: white;
+        }
+
+        .status-badge.coming-soon {
+            background: #ed8936;
+            color: white;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        .app-description {
+            color: #4a5568;
+            font-size: 1.05em;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .features-list {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .features-list li {
+            padding: 10px 0;
+            color: #2d3748;
+            font-size: 0.95em;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .features-list li:before {
+            content: "✓";
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 24px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .platforms {
+            margin-bottom: 25px;
+        }
+
+        .platforms-title {
+            font-size: 0.9em;
+            color: #718096;
+            font-weight: 600;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .platform-icons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .platform-icon {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            border-radius: 8px;
+            background: #f7fafc;
+            border: 2px solid #e2e8f0;
+            font-size: 0.9em;
+            font-weight: 600;
+            color: #2d3748;
+        }
+
+        .platform-icon.disabled {
+            opacity: 0.5;
+            border-color: #e2e8f0;
+        }
+
+        .platform-icon.available {
+            border-color: #48bb78;
+            background: #f0fff4;
+            color: #22543d;
+        }
+
+        .download-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .download-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 16px 24px;
+            border-radius: 12px;
+            font-size: 1em;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .download-btn.primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .download-btn.primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+        }
+
+        .download-btn.secondary {
+            background: #f7fafc;
+            color: #2d3748;
+            border: 2px solid #e2e8f0;
+        }
+
+        .download-btn.disabled {
+            background: #e2e8f0;
+            color: #a0aec0;
+            cursor: not-allowed;
+            position: relative;
+        }
+
+        .download-btn.disabled:after {
+            content: "Coming Soon";
+            position: absolute;
+            right: 16px;
+            background: #ed8936;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.75em;
+        }
+
+        .download-btn.coming-soon-large {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            font-size: 1.1em;
+            padding: 20px 32px;
+            box-shadow: 0 4px 15px rgba(240, 147, 251, 0.4);
+        }
+
+        .download-btn.coming-soon-large:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(240, 147, 251, 0.5);
+        }
+
+        .btn-icon {
+            font-size: 1.3em;
+        }
+
+        .waitlist-form {
+            margin-top: 20px;
+            padding: 20px;
+            background: #fff5f5;
+            border-radius: 12px;
+            border: 2px dashed #fc8181;
+        }
+
+        .waitlist-form h4 {
+            color: #c53030;
+            margin-bottom: 12px;
+            font-size: 0.95em;
+        }
+
+        .waitlist-input-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        .waitlist-input {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #feb2b2;
+            border-radius: 8px;
+            font-size: 0.95em;
+        }
+
+        .waitlist-submit {
+            padding: 12px 24px;
+            background: #f56565;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .waitlist-submit:hover {
+            background: #c53030;
+        }
+
+        @media (max-width: 768px) {
+            .apps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-header h1 {
+                font-size: 2em;
+            }
+
+            .app-card {
+                padding: 25px;
+            }
+
+            .download-buttons {
+                flex-direction: column;
+            }
+
+            .waitlist-input-group {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="section-header">
+            <h1>🚀 Our Apps</h1>
+            <p>Powerful tools designed to make your life easier</p>
+        </div>
+
+        <div class="apps-grid">
+            <!-- Task Reminder Pro App Card -->
+            <div class="app-card">
+                <div class="app-header">
+                    <div class="app-icon reminder">
+                        ⏰
+                    </div>
+                    <div class="app-title-group">
+                        <h2>Task Reminder Pro</h2>
+                        <p class="app-tagline">Never Miss What Matters</p>
+                        <span class="status-badge available">Available Soon</span>
+                    </div>
+                </div>
+
+                <p class="app-description">
+                    Never forget important tasks again! Smart voice-enabled reminders with custom intervals, 
+                    alarm sounds, and intelligent notifications that tell you both the task AND the current time.
+                </p>
+
+                <ul class="features-list">
+                    <li>🗣️ Voice announcements with current time</li>
+                    <li>🔄 Smart repeating reminders (seconds to hours)</li>
+                    <li>🎵 Custom alarm sounds or silent mode</li>
+                    <li>😴 Intelligent snooze options</li>
+                    <li>📅 Date-specific or daily reminders</li>
+                    <li>🎨 Beautiful themes</li>
+                </ul>
+
+                <div class="platforms">
+                    <div class="platforms-title">Available On:</div>
+                    <div class="platform-icons">
+                        <div class="platform-icon available">
+                            <span>📱</span>
+                            <span>Android<(Coming Soon)/span>
+                        </div>
+                        <div class="platform-icon disabled">
+                            <span>💻</span>
+                            <span>Windows (Coming Soon)</span>
+                        </div>
+                        <div class="platform-icon disabled">
+                            <span>🍎</span>
+                            <span>macOS (Coming Soon)</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="download-btn disabled">
+                <!-- <div class="download-buttons disabled">
+                   <a href="#" class="download-btn primary">-->
+                        <span class="btn-icon">📲</span>
+                        <span>Download on Google Play</span>
+                   <!--  </a>-->
+                    <button class="download-btn disabled">
+                        <span class="btn-icon">💻</span>
+                        <span>Download for Windows</span>
+                    </button>
+                    <button class="download-btn disabled">
+                        <span class="btn-icon">🍎</span>
+                        <span>Download for Mac</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Billing & Invoice Manager App Card -->
+            <div class="app-card">
+                <div class="app-header">
+                    <div class="app-icon billing">
+                        💳
+                    </div>
+                    <div class="app-title-group">
+                        <h2>Billing & Invoice Manager</h2>
+                        <p class="app-tagline">Smart Business Billing</p>
+                        <span class="status-badge coming-soon">Coming Soon</span>
+                    </div>
+                </div>
+
+                <p class="app-description">
+                    Professional billing made simple. Create beautiful invoices, track payments, 
+                    manage clients, and stay on top of your business finances with ease.
+                </p>
+
+                <ul class="features-list">
+                    <li>📄 Create professional invoices in seconds</li>
+                    <li>💰 Track payments and outstanding balances</li>
+                    <li>👥 Manage clients and contact information</li>
+                    <li>📊 Financial reports and analytics</li>
+                    <li>📧 Email invoices directly to clients</li>
+                    <li>🔒 Secure cloud backup</li>
+                </ul>
+
+                <div class="platforms">
+                    <div class="platforms-title">Launching On:</div>
+                    <div class="platform-icons">
+                        <div class="platform-icon disabled">
+                            <span>📱</span>
+                            <span>Android</span>
+                        </div>
+                        <div class="platform-icon disabled">
+                            <span>💻</span>
+                            <span>Windows</span>
+                        </div>
+                        <div class="platform-icon disabled">
+                            <span>🍎</span>
+                            <span>macOS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="download-buttons">
+                    <button class="download-btn coming-soon-large">
+                        <span class="btn-icon">🎉</span>
+                        <span>Join Waitlist - Get Notified at Launch!</span>
+                    </button>
+                </div>
+
+                <div class="waitlist-form">
+                    <h4>🔔 Be the first to know when we launch!</h4>
+                    <div class="waitlist-input-group">
+                        <input 
+                            type="email" 
+                            class="waitlist-input" 
+                            placeholder="Enter your email address"
+                        >
+                        <button class="waitlist-submit">Notify Me</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Add smooth scroll and interaction effects
+        document.querySelectorAll('.download-btn.primary, .download-btn.coming-soon-large').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                if (btn.classList.contains('coming-soon-large')) {
+                    e.preventDefault();
+                    alert('Thanks for your interest! Enter your email below to join the waitlist.');
+                }
+            });
+        });
+
+        document.querySelector('.waitlist-submit')?.addEventListener('click', () => {
+            const email = document.querySelector('.waitlist-input').value;
+            if (email) {
+                alert(`Thanks! We'll notify you at ${email} when Billing & Invoice Manager launches!`);
+                document.querySelector('.waitlist-input').value = '';
+            }
+        });
+    </script>
+</body>
+</html>
