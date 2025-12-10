@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Download, ExternalLink, Star, Zap, Bell, Volume2, Smartphone, ArrowRight } from 'lucide-react';
+import { Download, ExternalLink, Star, Zap, Bell, Volume2, Smartphone, Monitor, ArrowRight } from 'lucide-react';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 
@@ -10,6 +10,10 @@ function TaskReminderPro() {
 
   const handleDownload = () => {
     window.open('https://play.google.com/store/apps/details?id=com.carmidesigns.taskreminder', '_blank');
+  };
+
+  const handleMicrosoftStoreClick = () => {
+    window.open('https://apps.microsoft.com/store/detail/task-reminder-pro', '_blank');
   };
 
   const features = [
@@ -65,24 +69,32 @@ function TaskReminderPro() {
             <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
               <div>
                 <span className="inline-block px-4 py-2 bg-green-100 text-green-700 rounded-full text-sm font-semibold mb-4">
-                  Available Soon
+                  Available Now
                 </span>
                 <h1 className="text-5xl font-bold mb-4 text-gray-900">Task Reminder Pro</h1>
-                <p className="text-2xl text-cyan-600 font-semibold mb-6">Never Miss What Matters</p>
+                <p className="text-2xl text-amber-700 font-semibold mb-6">Never Miss What Matters</p>
                 <p className="text-lg text-gray-600 leading-relaxed mb-8">
                   Experience the power of intelligent reminders. Task Reminder Pro combines cutting-edge voice technology with an intuitive interface to ensure you never forget important tasks again. From medication reminders to project deadlines, we've got you covered.
                 </p>
-                <button
-                  onClick={handleDownload}
-                  className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-cyan-500 to-cyan-600 text-white px-8 py-4 rounded-lg font-semibold hover:from-cyan-600 hover:to-cyan-700 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
-                >
-                  <Download size={20} />
-                  Download on Google Play
-                  <ExternalLink size={16} />
-                </button>
+                <div className="flex flex-col sm:flex-row gap-3">
+                  <button
+                    onClick={handleDownload}
+                    className="flex-1 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-green-600 to-green-700 text-white px-6 py-3 rounded-lg font-semibold hover:from-green-700 hover:to-green-800 transition-all shadow-lg hover:shadow-xl"
+                  >
+                    <Smartphone size={18} />
+                    Google Play
+                  </button>
+                  <button
+                    onClick={handleMicrosoftStoreClick}
+                    className="flex-1 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-blue-600 to-blue-700 text-white px-6 py-3 rounded-lg font-semibold hover:from-blue-700 hover:to-blue-800 transition-all shadow-lg hover:shadow-xl"
+                  >
+                    <Monitor size={18} />
+                    Microsoft Store
+                  </button>
+                </div>
               </div>
 
-              <div className="bg-cyan-100 rounded-2xl p-6 shadow-xl">
+              <div className="bg-amber-100 rounded-2xl p-6 shadow-xl">
                 <img
                   src="/image.png"
                   alt="Task Reminder Pro Interface"
@@ -92,14 +104,14 @@ function TaskReminderPro() {
               </div>
             </div>
 
-            <div className="bg-gradient-to-r from-cyan-50 to-blue-50 rounded-2xl p-12 mb-20 border border-cyan-200">
+            <div className="bg-gradient-to-r from-amber-50 to-stone-50 rounded-2xl p-12 mb-20 border border-amber-200">
               <h2 className="text-3xl font-bold mb-8 text-gray-900 text-center">Key Features</h2>
               <div className="grid md:grid-cols-2 gap-8">
                 {features.map((feature, index) => {
                   const Icon = feature.icon;
                   return (
-                    <div key={index} className="bg-white p-6 rounded-xl shadow-md border border-cyan-100">
-                      <div className="w-12 h-12 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-lg flex items-center justify-center mb-4 shadow-md">
+                    <div key={index} className="bg-white p-6 rounded-xl shadow-md border border-amber-100">
+                      <div className="w-12 h-12 bg-gradient-to-br from-amber-700 to-amber-800 rounded-lg flex items-center justify-center mb-4 shadow-md">
                         <Icon className="text-white" size={24} />
                       </div>
                       <h3 className="text-xl font-bold mb-2 text-gray-900">{feature.title}</h3>
@@ -132,7 +144,7 @@ function TaskReminderPro() {
                     <ul className="space-y-2">
                       {category.items.map((item, i) => (
                         <li key={i} className="flex items-center gap-2 text-gray-600">
-                          <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
+                          <div className="w-2 h-2 bg-amber-700 rounded-full"></div>
                           {item}
                         </li>
                       ))}
@@ -142,7 +154,7 @@ function TaskReminderPro() {
               </div>
             </div>
 
-            <div className="bg-gradient-to-r from-cyan-500 to-cyan-600 rounded-2xl p-12 mb-20 text-white">
+            <div className="bg-gradient-to-r from-amber-700 to-amber-900 rounded-2xl p-12 mb-20 text-white">
               <h2 className="text-3xl font-bold mb-6 text-center">What Users Love</h2>
               <div className="grid md:grid-cols-3 gap-8">
                 {testimonials.map((testimonial, idx) => (
@@ -187,13 +199,22 @@ function TaskReminderPro() {
             <div className="mt-20 text-center">
               <h2 className="text-3xl font-bold mb-6 text-gray-900">Ready to Get Started?</h2>
               <p className="text-lg text-gray-600 mb-8">Download Task Reminder Pro today and transform how you manage your tasks.</p>
-              <button
-                onClick={handleDownload}
-                className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-cyan-500 to-cyan-600 text-white px-8 py-4 rounded-lg font-semibold hover:from-cyan-600 hover:to-cyan-700 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
-              >
-                Download Now
-                <ArrowRight size={20} />
-              </button>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <button
+                  onClick={handleDownload}
+                  className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-green-600 to-green-700 text-white px-8 py-4 rounded-lg font-semibold hover:from-green-700 hover:to-green-800 transition-all shadow-lg hover:shadow-xl"
+                >
+                  <Smartphone size={20} />
+                  Download on Android
+                </button>
+                <button
+                  onClick={handleMicrosoftStoreClick}
+                  className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-blue-600 to-blue-700 text-white px-8 py-4 rounded-lg font-semibold hover:from-blue-700 hover:to-blue-800 transition-all shadow-lg hover:shadow-xl"
+                >
+                  <Monitor size={20} />
+                  Download on Windows
+                </button>
+              </div>
             </div>
           </div>
         </div>

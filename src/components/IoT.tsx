@@ -52,7 +52,7 @@ function IoT() {
   ];
 
   return (
-    <section id="iot" className="py-20 bg-gradient-to-br from-cyan-50 via-white to-blue-50">
+    <section id="iot" className="py-20 bg-gradient-to-br from-amber-50 via-white to-stone-50">
       <div className="container mx-auto px-6">
         <div className="max-w-3xl mx-auto text-center mb-16">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">IoT Development</h2>
@@ -67,10 +67,10 @@ function IoT() {
             return (
               <div
                 key={index}
-                className="bg-white rounded-xl shadow-md hover:shadow-xl transition-all p-8 border border-cyan-100 group"
+                className="bg-white rounded-xl shadow-md hover:shadow-xl transition-all p-8 border border-amber-100 group"
               >
                 <div className="flex items-start gap-4 mb-4">
-                  <div className="w-14 h-14 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-lg flex items-center justify-center shadow-md group-hover:scale-110 transition-transform flex-shrink-0">
+                  <div className="w-14 h-14 bg-gradient-to-br from-amber-700 to-amber-800 rounded-lg flex items-center justify-center shadow-md group-hover:scale-110 transition-transform flex-shrink-0">
                     <Icon className="text-white" size={28} />
                   </div>
                   <div className="flex-1">
@@ -82,7 +82,7 @@ function IoT() {
                 <ul className="space-y-2">
                   {tech.features.map((feature, idx) => (
                     <li key={idx} className="flex items-center gap-2 text-gray-700 text-sm">
-                      <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
+                      <div className="w-2 h-2 bg-amber-700 rounded-full"></div>
                       {feature}
                     </li>
                   ))}
@@ -92,21 +92,21 @@ function IoT() {
           })}
         </div>
 
-        <div className="bg-white rounded-2xl shadow-xl p-12 border border-cyan-100 mb-20 max-w-6xl mx-auto">
+        <div className="bg-white rounded-2xl shadow-xl p-12 border border-amber-100 mb-20 max-w-6xl mx-auto">
           <h3 className="text-3xl font-bold mb-12 text-gray-900 text-center">
             IoT Solutions & Applications
           </h3>
 
           <div className="grid md:grid-cols-2 gap-8">
             {solutions.map((solution, index) => (
-              <div key={index} className="border-l-4 border-cyan-500 pl-6 py-4">
+              <div key={index} className="border-l-4 border-amber-700 pl-6 py-4">
                 <h4 className="text-xl font-bold text-gray-900 mb-2">{solution.category}</h4>
                 <p className="text-gray-600 mb-4">{solution.description}</p>
                 <div className="flex flex-wrap gap-2">
                   {solution.applications.map((app, idx) => (
                     <span
                       key={idx}
-                      className="px-3 py-1 bg-cyan-100 text-cyan-700 rounded-full text-xs font-semibold"
+                      className="px-3 py-1 bg-amber-100 text-amber-700 rounded-full text-xs font-semibold"
                     >
                       {app}
                     </span>
@@ -117,7 +117,7 @@ function IoT() {
           </div>
         </div>
 
-        <div className="bg-gradient-to-r from-cyan-500 to-cyan-600 rounded-2xl shadow-2xl p-12 text-white max-w-6xl mx-auto">
+        <div className="bg-gradient-to-r from-amber-700 to-amber-900 rounded-2xl shadow-2xl p-12 text-white max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h3 className="text-3xl font-bold mb-6">Why Choose Our IoT Services?</h3>
@@ -140,21 +140,21 @@ function IoT() {
             <div className="bg-white/10 backdrop-blur-sm rounded-xl p-8 border border-white/20">
               <div className="space-y-4">
                 <div className="flex items-center gap-3">
-                  <Cpu className="text-cyan-200" size={24} />
+                  <Cpu className="text-amber-100" size={24} />
                   <div>
                     <p className="font-semibold">Multi-Platform Support</p>
                     <p className="text-sm text-white/80">ESP32, Arduino, ARM-based MCUs</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
-                  <Wifi className="text-cyan-200" size={24} />
+                  <Wifi className="text-amber-100" size={24} />
                   <div>
                     <p className="font-semibold">Wireless Technologies</p>
                     <p className="text-sm text-white/80">WiFi, BLE, Bluetooth, LoRaWAN</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
-                  <Shield className="text-cyan-200" size={24} />
+                  <Shield className="text-amber-100" size={24} />
                   <div>
                     <p className="font-semibold">Security First</p>
                     <p className="text-sm text-white/80">Encryption, secure boot, OTA updates</p>
@@ -171,7 +171,7 @@ function IoT() {
           </p>
           <a
             href="#contact"
-            className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-cyan-500 to-cyan-600 text-white px-8 py-4 rounded-lg font-semibold hover:from-cyan-600 hover:to-cyan-700 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
+            className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-amber-700 to-amber-800 text-white px-8 py-4 rounded-lg font-semibold hover:from-amber-800 hover:to-amber-900 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
           >
             Start Your IoT Project
             <ArrowRight size={20} />

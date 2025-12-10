@@ -25,7 +25,7 @@ function Header() {
               <a
                 key={link.name}
                 href={link.href}
-                className="text-gray-700 hover:text-cyan-600 transition-colors font-medium"
+                className="text-gray-700 hover:text-amber-700 transition-colors font-medium"
               >
                 {link.name}
               </a>
@@ -47,7 +47,7 @@ function Header() {
               <a
                 key={link.name}
                 href={link.href}
-                className="text-gray-700 hover:text-cyan-600 transition-colors font-medium"
+                className="text-gray-700 hover:text-amber-700 transition-colors font-medium"
                 onClick={() => setMobileMenuOpen(false)}
               >
                 {link.name}

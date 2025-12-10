@@ -25,7 +25,7 @@ function Services() {
   ];
 
   return (
-    <section id="services" className="py-20 bg-gradient-to-br from-cyan-50 via-white to-cyan-50">
+    <section id="services" className="py-20 bg-gradient-to-br from-amber-50 via-white to-amber-50">
       <div className="container mx-auto px-6">
         <div className="max-w-3xl mx-auto text-center mb-16">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">Our Services</h2>
@@ -40,9 +40,9 @@ function Services() {
             return (
               <div
                 key={index}
-                className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all border border-gray-100 hover:border-cyan-200 group"
+                className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all border border-gray-100 hover:border-amber-200 group"
               >
-                <div className="w-12 h-12 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-lg flex items-center justify-center mb-4 shadow-md group-hover:scale-110 transition-transform">
+                <div className="w-12 h-12 bg-gradient-to-br from-amber-700 to-amber-800 rounded-lg flex items-center justify-center mb-4 shadow-md group-hover:scale-110 transition-transform">
                   <Icon className="text-white" size={24} />
                 </div>
                 <h3 className="text-lg font-bold mb-2 text-gray-900">{service.title}</h3>

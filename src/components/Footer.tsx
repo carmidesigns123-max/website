@@ -22,7 +22,7 @@ function Footer() {
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           <div className="md:col-span-1">
             <div className="mb-4">
-              <Logo className="[&_span]:text-white [&_div]:from-cyan-400 [&_div]:to-cyan-600" />
+              <Logo className="[&_span]:text-white [&_div]:from-amber-700 [&_div]:to-amber-900" />
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
               Creating innovative software solutions that make your life easier.
@@ -30,13 +30,13 @@ function Footer() {
           </div>
 
           <div>
-            <h3 className="font-bold text-lg mb-4 text-cyan-400">Quick Links</h3>
+            <h3 className="font-bold text-lg mb-4 text-amber-600">Quick Links</h3>
             <ul className="space-y-2">
               {quickLinks.map((link) => (
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    className="text-gray-400 hover:text-cyan-400 transition-colors text-sm"
+                    className="text-gray-400 hover:text-amber-600 transition-colors text-sm"
                   >
                     {link.name}
                   </a>
@@ -46,13 +46,13 @@ function Footer() {
           </div>
 
           <div>
-            <h3 className="font-bold text-lg mb-4 text-cyan-400">Legal</h3>
+            <h3 className="font-bold text-lg mb-4 text-amber-600">Legal</h3>
             <ul className="space-y-2">
               {legalLinks.map((link) => (
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    className="text-gray-400 hover:text-cyan-400 transition-colors text-sm"
+                    className="text-gray-400 hover:text-amber-600 transition-colors text-sm"
                   >
                     {link.name}
                   </a>
@@ -62,7 +62,7 @@ function Footer() {
           </div>
 
           <div>
-            <h3 className="font-bold text-lg mb-4 text-cyan-400">Contact Info</h3>
+            <h3 className="font-bold text-lg mb-4 text-amber-600">Contact Info</h3>
             <ul className="space-y-2 text-gray-400 text-sm">
               <li>206/E</li>
               <li>Kochi, KERALA</li>
@@ -73,7 +73,7 @@ function Footer() {
                 </a>
               </li>
               <li>
-                <a href="mailto:mail@carmidesigns.com" className="hover:text-cyan-400 transition-colors">
+                <a href="mailto:mail@carmidesigns.com" className="hover:text-amber-600 transition-colors">
                   mail@carmidesigns.com
                 </a>
               </li>

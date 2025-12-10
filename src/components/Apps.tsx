@@ -16,6 +16,10 @@ function Apps() {
     window.open('https://play.google.com/store/apps/details?id=com.carmidesigns.taskreminder', '_blank');
   };
 
+  const handleMicrosoftStoreClick = () => {
+    window.open('https://apps.microsoft.com/store/detail/task-reminder-pro', '_blank');
+  };
+
   return (
     <section id="apps" className="py-20 bg-white">
       <div className="container mx-auto px-6">
@@ -27,14 +31,14 @@ function Apps() {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
-          <div className="bg-gradient-to-br from-white to-cyan-50 rounded-2xl shadow-xl p-8 border border-cyan-100 hover:shadow-2xl transition-shadow">
+          <div className="bg-gradient-to-br from-white to-amber-50 rounded-2xl shadow-xl p-8 border border-amber-100 hover:shadow-2xl transition-shadow">
             <div className="flex items-start gap-4 mb-6">
-              <div className="w-16 h-16 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-2xl flex items-center justify-center shadow-lg flex-shrink-0">
+              <div className="w-16 h-16 bg-gradient-to-br from-amber-700 to-amber-800 rounded-2xl flex items-center justify-center shadow-lg flex-shrink-0">
                 <Bell className="text-white" size={32} />
               </div>
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-1">Task Reminder Pro</h3>
-                <p className="text-cyan-600 font-semibold">Never Miss What Matters</p>
+                <p className="text-amber-700 font-semibold">Never Miss What Matters</p>
                 <span className="inline-block mt-2 px-3 py-1 bg-green-500 text-white text-xs font-bold rounded-full uppercase">
                   Available Now
                 </span>
@@ -56,7 +60,7 @@ function Apps() {
                 'Beautiful themes',
               ].map((feature, idx) => (
                 <li key={idx} className="flex items-start gap-3">
-                  <div className="w-5 h-5 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <div className="w-5 h-5 bg-gradient-to-br from-amber-700 to-amber-800 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
                     <span className="text-white text-xs font-bold">✓</span>
                   </div>
                   <span className="text-gray-700">{feature}</span>
@@ -64,7 +68,7 @@ function Apps() {
               ))}
             </ul>
 
-            <div className="mb-6 p-4 bg-cyan-100 rounded-lg border border-cyan-300">
+            <div className="mb-6 p-4 bg-amber-100 rounded-lg border border-amber-300">
               <img
                 src="/image.png"
                 alt="Task Reminder Pro Screenshot"
@@ -82,9 +86,9 @@ function Apps() {
                   <Smartphone size={18} className="text-green-600" />
                   <span className="text-sm font-semibold text-green-700">Android</span>
                 </div>
-                <div className="flex items-center gap-2 px-4 py-2 bg-gray-100 border-2 border-gray-300 rounded-lg opacity-60">
-                  <Monitor size={18} className="text-gray-500" />
-                  <span className="text-sm font-semibold text-gray-500">Windows (Soon)</span>
+                <div className="flex items-center gap-2 px-4 py-2 bg-blue-50 border-2 border-blue-300 rounded-lg">
+                  <Monitor size={18} className="text-blue-600" />
+                  <span className="text-sm font-semibold text-blue-700">Windows</span>
                 </div>
                 <div className="flex items-center gap-2 px-4 py-2 bg-gray-100 border-2 border-gray-300 rounded-lg opacity-60">
                   <Monitor size={18} className="text-gray-500" />
@@ -96,7 +100,7 @@ function Apps() {
             <div className="space-y-3">
               <button
                 onClick={handleGooglePlayClick}
-                className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-cyan-500 to-cyan-600 text-white px-6 py-3 rounded-lg font-semibold hover:from-cyan-600 hover:to-cyan-700 transition-all shadow-lg hover:shadow-xl"
+                className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-amber-700 to-amber-800 text-white px-6 py-3 rounded-lg font-semibold hover:from-amber-800 hover:to-amber-900 transition-all shadow-lg hover:shadow-xl"
               >
                 <Download size={20} />
                 Download on Google Play
@@ -104,20 +108,18 @@ function Apps() {
               </button>
               <a
                 href="/task-reminder-pro"
-                className="w-full flex items-center justify-center gap-2 bg-white text-cyan-600 px-6 py-3 rounded-lg font-semibold border-2 border-cyan-600 hover:bg-cyan-50 transition-all"
+                className="w-full flex items-center justify-center gap-2 bg-white text-amber-700 px-6 py-3 rounded-lg font-semibold border-2 border-amber-700 hover:bg-amber-50 transition-all"
               >
                 Learn More
                 <ExternalLink size={16} />
               </a>
               <button
-                disabled
-                className="w-full flex items-center justify-center gap-2 bg-gray-200 text-gray-500 px-6 py-3 rounded-lg font-semibold cursor-not-allowed relative"
+                onClick={handleMicrosoftStoreClick}
+                className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-blue-500 to-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:from-blue-600 hover:to-blue-700 transition-all shadow-lg hover:shadow-xl"
               >
                 <Monitor size={20} />
-                Download for Windows
-                <span className="absolute right-4 px-2 py-1 bg-orange-500 text-white text-xs font-bold rounded">
-                  Coming Soon
-                </span>
+                Download on Microsoft Store
+                <ExternalLink size={16} />
               </button>
               <button
                 disabled

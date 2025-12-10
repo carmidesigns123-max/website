@@ -36,9 +36,9 @@ function About() {
             return (
               <div
                 key={index}
-                className="bg-gradient-to-br from-cyan-50 to-white p-8 rounded-xl shadow-md hover:shadow-xl transition-shadow border border-cyan-100"
+                className="bg-gradient-to-br from-amber-50 to-white p-8 rounded-xl shadow-md hover:shadow-xl transition-shadow border border-amber-100"
               >
-                <div className="w-14 h-14 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-lg flex items-center justify-center mb-4 shadow-md">
+                <div className="w-14 h-14 bg-gradient-to-br from-amber-700 to-amber-800 rounded-lg flex items-center justify-center mb-4 shadow-md">
                   <Icon className="text-white" size={28} />
                 </div>
                 <h3 className="text-xl font-bold mb-3 text-gray-900">{feature.title}</h3>

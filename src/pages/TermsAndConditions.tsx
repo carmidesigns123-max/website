@@ -134,9 +134,9 @@ function TermsAndConditions() {
               <p className="text-gray-600 leading-relaxed mb-4">
                 If you have any questions about these Terms and Conditions, please contact us:
               </p>
-              <div className="bg-cyan-50 p-6 rounded-lg border border-cyan-100">
+              <div className="bg-amber-50 p-6 rounded-lg border border-amber-100">
                 <p className="font-bold text-gray-900 mb-2">Carmi Designs</p>
-                <p className="text-gray-600">Email: <a href="mailto:mail@carmidesigns.com" className="text-cyan-600 hover:text-cyan-700">mail@carmidesigns.com</a></p>
+                <p className="text-gray-600">Email: <a href="mailto:mail@carmidesigns.com" className="text-amber-700 hover:text-amber-800">mail@carmidesigns.com</a></p>
                 <p className="text-gray-600">Phone: <a href="tel:+917348929202" className="text-cyan-600 hover:text-cyan-700">+91 73489 29202</a></p>
                 <p className="text-gray-600 mt-2">
                   Address: 206/E<br />
