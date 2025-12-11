@@ -62,18 +62,12 @@ function Footer() {
           </div>
 
           <div>
-            <h3 className="font-bold text-lg mb-4 text-amber-600">Contact Info</h3>
+            <h3 className="font-bold text-lg mb-4 text-amber-600">Get in Touch</h3>
             <ul className="space-y-2 text-gray-400 text-sm">
-              <li>206/E</li>
               <li>Kochi, KERALA</li>
               <li>683563, India</li>
-              <li className="pt-2">
-                <a href="tel:+917348929202" className="hover:text-cyan-400 transition-colors">
-                  +91 73489 29202
-                </a>
-              </li>
-              <li>
-                <a href="mailto:mail@carmidesigns.com" className="hover:text-amber-600 transition-colors">
+              <li className="pt-4">
+                <a href="mailto:mail@carmidesigns.com" className="hover:text-amber-600 transition-colors font-medium">
                   mail@carmidesigns.com
                 </a>
               </li>
