@@ -6,44 +6,44 @@ function FAQ() {
 
   const faqs = [
     {
-      question: 'What is Task Reminder Pro?',
-      answer: 'Task Reminder Pro is a voice-enabled reminder application that helps you never forget important tasks. It announces both your task and the current time, making it easy to stay on top of your responsibilities without constantly checking your phone.',
+      question: 'What services does Carmi Designs offer?',
+      answer: 'We specialize in custom software development, mobile app creation, IoT solutions with WiFi integration, embedded systems design, and UI/UX design. Our team works with businesses of all sizes to deliver innovative digital solutions tailored to your needs.',
     },
     {
-      question: 'Is Task Reminder Pro available on all platforms?',
-      answer: 'Task Reminder Pro is currently available on Android through Google Play Store and on Windows through Microsoft Store. macOS version coming soon. We\'re continuously working on expanding to more platforms.',
+      question: 'How long does a typical project take?',
+      answer: 'Project timelines vary based on complexity and scope. Simple applications may take 4-8 weeks, while complex systems can take 3-6 months. We provide detailed timelines during the consultation phase and maintain regular communication throughout development.',
     },
     {
-      question: 'Can I set custom alarm sounds?',
-      answer: 'Yes! Task Reminder Pro offers multiple built-in alarm sounds and also allows you to choose silent mode if you prefer visual notifications only.',
+      question: 'Do you provide ongoing support after launch?',
+      answer: 'Yes! We offer comprehensive post-launch support including bug fixes, performance optimization, feature updates, and technical maintenance. We can discuss support packages tailored to your specific needs.',
     },
     {
-      question: 'How do smart repeating reminders work?',
-      answer: 'Smart reminders allow you to set custom intervals ranging from seconds to hours. You can configure them to repeat daily, on specific days, or just once. The app intelligently schedules reminders based on your preferences.',
+      question: 'What is your development process?',
+      answer: 'Our process includes: requirements gathering, system design, development with regular checkpoints, quality assurance testing, deployment, and ongoing support. We follow agile methodologies to ensure flexibility, transparency, and quality throughout the project.',
     },
     {
-      question: 'What is the Billing & Invoice Manager app?',
-      answer: 'Billing & Invoice Manager is our upcoming app designed for small business owners and freelancers. It helps you create professional invoices, track payments, manage clients, and generate financial reports. It will be available on Android, Windows, and macOS.',
+      question: 'Do you work with startups and enterprises?',
+      answer: 'Absolutely! We work with startups, small businesses, and enterprises. Whether you need an MVP to launch quickly or a scalable enterprise solution, our team adapts to your needs, budget, and timeline.',
     },
     {
-      question: 'When will Billing & Invoice Manager be available?',
-      answer: 'We\'re currently in the final stages of development. You can join our waitlist on the Apps section of our website to be notified as soon as it launches.',
+      question: 'How do you ensure code quality and security?',
+      answer: 'We follow industry best practices including code reviews, automated testing, security audits, and compliance checks. Our team stays updated with the latest security standards and implements encryption, secure authentication, and data protection measures.',
     },
     {
-      question: 'Do you offer custom development services?',
-      answer: 'Yes! We specialize in custom software development, mobile app development, UI/UX design, and IoT solutions. Contact us to discuss your project requirements.',
+      question: 'What IoT and embedded systems expertise do you have?',
+      answer: 'We have extensive experience in IoT development including WiFi integration, embedded firmware development, sensor integration, wireless protocols (MQTT, BLE, LoRaWAN), edge computing, and complete IoT architecture design for smart home, industrial, healthcare, and environmental applications.',
     },
     {
-      question: 'What IoT services do you offer?',
-      answer: 'We provide comprehensive IoT development services including WiFi-enabled devices, embedded systems design, IoT connectivity solutions, and security implementation for smart home automation, industrial IoT, healthcare devices, and environmental monitoring.',
+      question: 'How can I get started with a project?',
+      answer: 'Simply reach out through our contact form or email us at mail@carmidesigns.com. We\'ll schedule a consultation to understand your requirements, discuss solutions, provide a proposal, and outline the next steps.',
     },
     {
-      question: 'Is my data safe with your apps?',
-      answer: 'Yes, we prioritize security and implement encryption, secure authentication, and best practices for data protection. All data transmission is encrypted, and we comply with privacy regulations.',
+      question: 'What is your pricing model?',
+      answer: 'We offer flexible pricing based on project scope, complexity, and timeline. We can work with fixed-price projects, time-and-materials models, or dedicated team arrangements. We\'ll discuss what works best for your budget during consultation.',
     },
     {
-      question: 'How do I contact support?',
-      answer: 'You can reach us at mail@carmidesigns.com. We\'re here to help with any questions or issues you might have.',
+      question: 'Do you provide technical consultation before starting a project?',
+      answer: 'Yes! We offer free initial consultation to understand your vision, assess technical feasibility, recommend solutions, and provide insights. This helps us create an accurate proposal and ensures we\'re the right fit for your project.',
     },
   ];
 
