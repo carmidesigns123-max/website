@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Download, ExternalLink, Star, Zap, Bell, Volume2, Smartphone, Monitor, ArrowRight } from 'lucide-react';
+import { Star, Zap, Bell, Volume2, Smartphone, Monitor } from 'lucide-react';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 
